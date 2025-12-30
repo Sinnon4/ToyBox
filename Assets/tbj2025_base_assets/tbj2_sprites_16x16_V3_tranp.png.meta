@@ -1787,7 +1787,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tbj2_sprites_16x16_V3_tranp_74
+      name: hit
       rect:
         serializedVersion: 2
         x: 160
@@ -3547,7 +3547,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tbj2_sprites_16x16_V3_tranp_154
+      name: looker
       rect:
         serializedVersion: 2
         x: 160
@@ -4493,7 +4493,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: tbj2_sprites_16x16_V3_tranp_197
+      name: gold
       rect:
         serializedVersion: 2
         x: 80
@@ -5851,11 +5851,14 @@ TextureImporter:
       frameTopRight: -196049388
       goblin1: 353530668
       goblin2: -1633746459
+      gold: 1473943258
       grass2: 663645864
       ground2: -1189583177
       heart: 1005173909
+      hit: -558950415
       key: 151438184
       keyGold: -1458895347
+      looker: -1653355885
       potion: -1639969599
       r: 916139399
       redFace1: 1966548772
@@ -5907,7 +5910,6 @@ TextureImporter:
       tbj2_sprites_16x16_V3_tranp_150: 721520293
       tbj2_sprites_16x16_V3_tranp_151: -245851959
       tbj2_sprites_16x16_V3_tranp_153: 235196493
-      tbj2_sprites_16x16_V3_tranp_154: -1653355885
       tbj2_sprites_16x16_V3_tranp_155: 428409170
       tbj2_sprites_16x16_V3_tranp_157: 1394980484
       tbj2_sprites_16x16_V3_tranp_158: -2080518978
@@ -5945,7 +5947,6 @@ TextureImporter:
       tbj2_sprites_16x16_V3_tranp_194: 684509507
       tbj2_sprites_16x16_V3_tranp_195: 1211074992
       tbj2_sprites_16x16_V3_tranp_196: 37797349
-      tbj2_sprites_16x16_V3_tranp_197: 1473943258
       tbj2_sprites_16x16_V3_tranp_198: 1711721074
       tbj2_sprites_16x16_V3_tranp_199: 1335577495
       tbj2_sprites_16x16_V3_tranp_2: -4818052301399019772
@@ -6033,7 +6034,6 @@ TextureImporter:
       tbj2_sprites_16x16_V3_tranp_71: 1107931170
       tbj2_sprites_16x16_V3_tranp_72: -580255133
       tbj2_sprites_16x16_V3_tranp_73: -862225864
-      tbj2_sprites_16x16_V3_tranp_74: -558950415
       tbj2_sprites_16x16_V3_tranp_75: 233159180
       tbj2_sprites_16x16_V3_tranp_76: -1708157551
       tbj2_sprites_16x16_V3_tranp_77: 2398405

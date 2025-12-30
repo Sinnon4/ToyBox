@@ -1116,13 +1116,13 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_45
+      name: Chest
       rect:
         serializedVersion: 2
         x: 104
-        y: 105
+        y: 104
         width: 8
-        height: 6
+        height: 8
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -4372,7 +4372,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_193
+      name: '!'
       rect:
         serializedVersion: 2
         x: 8
@@ -4394,7 +4394,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_194
+      name: QUOTE
       rect:
         serializedVersion: 2
         x: 16
@@ -4658,7 +4658,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_206
+      name: .
       rect:
         serializedVersion: 2
         x: 112
@@ -4878,7 +4878,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_226
+      name: B
       rect:
         serializedVersion: 2
         x: 16
@@ -4922,7 +4922,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_229
+      name: E
       rect:
         serializedVersion: 2
         x: 40
@@ -4944,7 +4944,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_230
+      name: F
       rect:
         serializedVersion: 2
         x: 48
@@ -5032,7 +5032,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_235
+      name: K
       rect:
         serializedVersion: 2
         x: 88
@@ -5076,7 +5076,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_239
+      name: O
       rect:
         serializedVersion: 2
         x: 120
@@ -5142,7 +5142,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_242
+      name: R
       rect:
         serializedVersion: 2
         x: 16
@@ -5164,7 +5164,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_243
+      name: S
       rect:
         serializedVersion: 2
         x: 24
@@ -5186,7 +5186,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_244
+      name: T
       rect:
         serializedVersion: 2
         x: 32
@@ -5230,7 +5230,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_247
+      name: W
       rect:
         serializedVersion: 2
         x: 56
@@ -5252,7 +5252,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: ToyBoxJam3_248
+      name: X
       rect:
         serializedVersion: 2
         x: 64
@@ -5773,10 +5773,12 @@ TextureImporter:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":8.0,"y":6.0},"gridSpriteOffset":{"x":0.0,"y":1.0},"gridSpritePadding":{"x":0.0,"y":2.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
+      '!': 467505012
       (: -1866926356
       ): 1999039768
       +: 1990433754
       '-': -734685577
+      .: 1198879171
       0: 1626220355
       1: 1313423386
       2: 589464547
@@ -5788,16 +5790,26 @@ TextureImporter:
       8: -1181018676
       9: -827456469
       A: -2098797778
+      B: -1828934532
       C: 1168263099
       COLON: 138704061
+      Chest: 765419165
       D: 1821637092
+      E: -2016561946
+      F: 618274995
       G: 1679865152
       H: -82100402
       I: 1118745399
+      K: 458643014
       L: 3936792
       M: 1062396140
       N: 1980878136
+      O: -796687933
       P: -1652133207
+      QUOTE: 1043908066
+      R: 66849054
+      S: 161775270
+      T: 2079458547
       ToyBoxJam3_0: 4099985850844092017
       ToyBoxJam3_1: 541547460
       ToyBoxJam3_10: 1666470373
@@ -5902,8 +5914,6 @@ TextureImporter:
       ToyBoxJam3_19: -1167481985
       ToyBoxJam3_190: 403394787
       ToyBoxJam3_191: 430138436
-      ToyBoxJam3_193: 467505012
-      ToyBoxJam3_194: 1043908066
       ToyBoxJam3_195: -502562826
       ToyBoxJam3_196: 102255147
       ToyBoxJam3_197: 188385753
@@ -5913,7 +5923,6 @@ TextureImporter:
       ToyBoxJam3_20: 809370090
       ToyBoxJam3_202: -1921443990
       ToyBoxJam3_204: -2139128609
-      ToyBoxJam3_206: 1198879171
       ToyBoxJam3_207: 2084228414
       ToyBoxJam3_21: 18579288
       ToyBoxJam3_219: -582548575
@@ -5923,20 +5932,10 @@ TextureImporter:
       ToyBoxJam3_222: -793549825
       ToyBoxJam3_223: 1031067358
       ToyBoxJam3_224: -278129780
-      ToyBoxJam3_226: -1828934532
-      ToyBoxJam3_229: -2016561946
       ToyBoxJam3_23: -1686738262
-      ToyBoxJam3_230: 618274995
       ToyBoxJam3_234: 1167316174
-      ToyBoxJam3_235: 458643014
-      ToyBoxJam3_239: -796687933
       ToyBoxJam3_24: -1094197083
       ToyBoxJam3_241: -616309213
-      ToyBoxJam3_242: 66849054
-      ToyBoxJam3_243: 161775270
-      ToyBoxJam3_244: 2079458547
-      ToyBoxJam3_247: -1523406017
-      ToyBoxJam3_248: -317733194
       ToyBoxJam3_25: -2064485712
       ToyBoxJam3_250: 1546473340
       ToyBoxJam3_251: 332535849
@@ -5965,7 +5964,6 @@ TextureImporter:
       ToyBoxJam3_42: 893962010
       ToyBoxJam3_43: 1753111402
       ToyBoxJam3_44: -150572237
-      ToyBoxJam3_45: 765419165
       ToyBoxJam3_46: -2063842669
       ToyBoxJam3_47: -2007159494
       ToyBoxJam3_48: 944080176
@@ -6027,6 +6025,8 @@ TextureImporter:
       ToyBoxJam3_99: -578943774
       U: -1544848735
       V: -33003235
+      W: -1523406017
+      X: -317733194
       Y: 1899406049
       space: -423528990
   mipmapLimitGroupName: 

@@ -1,10 +1,11 @@
 using UnityEngine;
+using UnityEngine.InputSystem;
 using UnityEngine.SceneManagement;
 
 public class Menu : MonoBehaviour
 {
-    public void Play()
+    void Update()
     {
-        SceneManager.LoadSceneAsync(1);
+        if (Keyboard.current.eKey.wasPressedThisFrame) SceneManager.LoadSceneAsync(1);
     }
 }

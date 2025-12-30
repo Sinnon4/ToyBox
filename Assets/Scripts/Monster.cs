@@ -1,4 +1,3 @@
-using System;
 using System.Collections;
 using TMPro;
 using UnityEngine;
@@ -7,9 +6,13 @@ using UnityEngine.UI;
 public class Monster : MonoBehaviour
 {
     Player player;
+    public AudioSource srce;
+    public AudioClip hitClip;
 
     [SerializeField] public Image background;
-    [SerializeField] public GameObject border, monster;
+    [SerializeField] public GameObject border, monster, textBackground;
+    [SerializeField] Color hardModeMonster;
+    [SerializeField] Image[] borders;
 
     [SerializeField] public int minLvl, maxLvl, HPMultiplier;
     int lvl, hp;
@@ -22,14 +25,25 @@ public class Monster : MonoBehaviour
     void Awake()
     {
         player = FindAnyObjectByType<Player>();
+        srce = GetComponent<AudioSource>();
         
-        lvl = UnityEngine.Random.Range(minLvl, Mathf.Min(maxLvl,player.lvl+3));
-        hp = HPMultiplier * lvl;
+        if (player.lvl < 8) lvl = Random.Range(minLvl, Mathf.Min(maxLvl,player.lvl+3));
+        else lvl = Random.Range(minLvl, Mathf.Min(maxLvl,player.lvl+5));
+
+        if (!player.hardMode) hp = HPMultiplier * lvl;
+        else hp = HPMultiplier * lvl * 2;
 
         lvlText.text = lvl.ToString();
         hpText.text = hp.ToString();
 
-        attackTime = UnityEngine.Random.Range(minTimeToAttack, minTimeToAttack + 1);
+        if (player.hardMode)
+        {
+            monster.GetComponent<Image>().color = hardModeMonster;
+            foreach (Image im in borders) im.color = Color.red;
+            minTimeToAttack--;
+        }
+
+        attackTime = Random.Range(minTimeToAttack, minTimeToAttack + 1);
     }
 
     void Update()
@@ -65,8 +79,7 @@ public class Monster : MonoBehaviour
         yield return new WaitForSeconds(animateAttack / 4);
 
         player.playerTakeDmg();
-        attackTime = UnityEngine.Random.Range(minTimeToAttack, minTimeToAttack + 2);
+        attackTime = Random.Range(minTimeToAttack, minTimeToAttack + 2);
         attacking = false;
-        yield return null;
     }
 }
